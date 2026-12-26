@@ -1,0 +1,6 @@
+{
+  "name": "Digital Heritage Portal",
+  "description": "An interactive Indian heritage platform featuring State-to-District exploration, live Google Maps, Three.js 3D monument models, virtual guided walks, cultural events, and a searchable digital archive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
